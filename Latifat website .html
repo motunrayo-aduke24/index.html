@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Omotoso Latifat Motunrayo | Aesthetic Female Products</title>
+  <style>
+    /* 1. Colors and fonts I can reuse everywhere */
+    :root {
+      --navy: #0b2a5b;
+      --blue: #1e5bd8;
+      --sky: #dcebff;
+      --mist: #f3f8ff;
+      --white: #ffffff;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+
+    /* 2. Basic reset */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--sans);
+      background: var(--mist);
+      color: var(--navy);
+      line-height: 1.6;
+    }
+    a:focus-visible, .btn:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
+
+    /* 3. Top bar */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 20px;
+      background: var(--white);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 1px solid var(--sky);
+    }
+    .logo { font-family: var(--serif); font-weight: bold; font-size: 1.1rem; color: var(--navy); text-decoration: none; }
+    nav a { color: var(--blue); text-decoration: none; margin-left: 14px; font-size: 0.95rem; }
+
+    /* 4. Hero (the first big section) */
+    .hero {
+      background: var(--blue);
+      color: var(--white);
+      padding: 64px 20px 72px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -80px;
+      bottom: -80px;
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      background: var(--sky);
+      opacity: 0.18;
+    }
+    .hero-inner, .section-inner { max-width: 960px; margin: 0 auto; position: relative; }
+    .hero h1 { font-family: var(--serif); font-size: clamp(2.2rem, 9vw, 4.2rem); line-height: 1.1; margin-bottom: 16px; }
+    .hero p { max-width: 520px; font-size: 1.1rem; margin-bottom: 28px; }
+    .btn {
+      display: inline-block;
+      padding: 14px 26px;
+      border-radius: 999px;
+      background: var(--white);
+      color: var(--blue);
+      font-weight: bold;
+      text-decoration: none;
+    }
+    .btn.dark { background: var(--blue); color: var(--white); }
+
+    /* 5. Sections */
+    section { padding: 56px 20px; }
+    section h2 { font-family: var(--serif); font-size: 1.9rem; margin-bottom: 8px; }
+    .lead { margin-bottom: 28px; max-width: 560px; }
+
+    /* 6. Product cards: 1 column on phone, 2 on bigger screens */
+    .grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .card { background: var(--white); border-radius: 18px; overflow: hidden; border: 1px solid var(--sky); }
+    .tile { height: 120px; background: linear-gradient(135deg, var(--sky), var(--blue)); }
+    .card:nth-child(2) .tile { background: linear-gradient(135deg, var(--blue), var(--navy)); }
+    .card:nth-child(3) .tile { background: linear-gradient(135deg, var(--navy), var(--sky)); }
+    .card:nth-child(4) .tile { background: linear-gradient(135deg, var(--sky), var(--navy)); }
+    .card-body { padding: 16px 18px 20px; }
+    .card h3 { font-family: var(--serif); font-size: 1.2rem; margin-bottom: 4px; }
+    .card p { font-size: 0.95rem; margin-bottom: 12px; }
+    .card a { color: var(--blue); font-weight: bold; text-decoration: none; }
+
+    /* 6b. Project pictures and the green WhatsApp button */
+    .pic { display: block; width: 100%; height: auto; background: var(--sky); }
+    .btn.whatsapp { background: #17803d; color: var(--white); }
+    .btn.whatsapp:hover { background: #0f6a31; }
+
+    /* 7. About and goal */
+    .about { background: var(--white); }
+    .goal { background: var(--navy); color: var(--white); }
+    .goal strong { font-family: var(--serif); font-size: 2.4rem; display: block; margin: 8px 0; }
+
+    /* 8. Contact */
+    .contact-buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+
+    footer { text-align: center; padding: 24px 20px; font-size: 0.9rem; background: var(--white); }
+
+    /* 9. Bigger screens: 2 columns for cards */
+    @media (min-width: 700px) {
+      .grid { grid-template-columns: repeat(2, 1fr); }
+      header { padding: 16px 40px; }
+    }
+    @media (min-width: 960px) {
+      .projects .grid { grid-template-columns: repeat(3, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a class="logo" href="#top">Latifat M.</a>
+    <nav>
+      <a href="#shop">Shop</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="hero-inner">
+        <h1>Omotoso Latifat Motunrayo</h1>
+        <p>Aesthetic products for women, picked with care and sold online from Ikire.</p>
+        <a class="btn" href="#shop">See the products</a>
+      </div>
+    </div>
+
+    <section id="shop">
+      <div class="section-inner">
+        <h2>What I sell</h2>
+        <p class="lead">Simple, pretty things that make your everyday routine feel special.</p>
+        <div class="grid">
+          <div class="card">
+            <div class="tile"></div>
+            <div class="card-body">
+              <h3>Skincare</h3>
+              <p>Gentle products for a fresh, glowing look.</p>
+              <a href="#contact">Order this</a>
+            </div>
+          </div>
+          <div class="card">
+            <div class="tile"></div>
+            <div class="card-body">
+              <h3>Lip care and makeup</h3>
+              <p>Glosses, balms and everyday colour.</p>
+              <a href="#contact">Order this</a>
+            </div>
+          </div>
+          <div class="card">
+            <div class="tile"></div>
+            <div class="card-body">
+              <h3>Hair accessories</h3>
+              <p>Clips, bands and scarves for every style.</p>
+              <a href="#contact">Order this</a>
+            </div>
+          </div>
+          <div class="card">
+            <div class="tile"></div>
+            <div class="card-body">
+              <h3>Jewelry</h3>
+              <p>Light, elegant pieces you can wear daily.</p>
+              <a href="#contact">Order this</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <div class="section-inner">
+        <h2>My projects</h2>
+        <p class="lead">Websites I have built while learning to code.</p>
+        <div class="grid">
+
+          <div class="card">
+            <svg class="pic" viewBox="0 0 320 180" role="img" aria-label="Drawing of a shop website on a laptop screen">
+              <rect width="320" height="180" fill="#dcebff"/>
+              <rect x="60" y="25" width="200" height="130" rx="10" fill="#ffffff"/>
+              <rect x="60" y="25" width="200" height="22" rx="10" fill="#1e5bd8"/>
+              <circle cx="76" cy="36" r="4" fill="#ffffff"/>
+              <circle cx="90" cy="36" r="4" fill="#ffffff"/>
+              <rect x="76" y="62" width="90" height="12" rx="6" fill="#0b2a5b"/>
+              <rect x="76" y="82" width="140" height="8" rx="4" fill="#9dbdf5"/>
+              <rect x="76" y="110" width="50" height="30" rx="6" fill="#1e5bd8"/>
+              <rect x="135" y="110" width="50" height="30" rx="6" fill="#1e5bd8"/>
+              <rect x="194" y="110" width="50" height="30" rx="6" fill="#1e5bd8"/>
+            </svg>
+            <div class="card-body">
+              <h3>Aesthetic Shop Website</h3>
+              <p>A one-page blue website for selling beauty products online.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <svg class="pic" viewBox="0 0 320 180" role="img" aria-label="Drawing of a skincare bottle">
+              <rect width="320" height="180" fill="#1e5bd8"/>
+              <circle cx="60" cy="50" r="24" fill="#ffffff" opacity="0.2"/>
+              <circle cx="265" cy="135" r="34" fill="#ffffff" opacity="0.2"/>
+              <rect x="147" y="30" width="26" height="28" rx="4" fill="#0b2a5b"/>
+              <rect x="135" y="56" width="50" height="100" rx="12" fill="#ffffff"/>
+              <rect x="145" y="90" width="30" height="34" rx="4" fill="#dcebff"/>
+            </svg>
+            <div class="card-body">
+              <h3>Skincare Product Page</h3>
+              <p>A clean page that shows one product with its details and an order button.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <svg class="pic" viewBox="0 0 320 180" role="img" aria-label="Drawing of a phone showing a contact page">
+              <rect width="320" height="180" fill="#0b2a5b"/>
+              <rect x="115" y="14" width="90" height="152" rx="14" fill="#ffffff"/>
+              <rect x="125" y="26" width="70" height="26" rx="6" fill="#1e5bd8"/>
+              <rect x="125" y="62" width="70" height="8" rx="4" fill="#9dbdf5"/>
+              <rect x="125" y="78" width="50" height="8" rx="4" fill="#9dbdf5"/>
+              <rect x="125" y="132" width="70" height="22" rx="11" fill="#17803d"/>
+            </svg>
+            <div class="card-body">
+              <h3>Mobile Contact Page</h3>
+              <p>A simple phone-friendly page that lets customers message me quickly.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="section-inner">
+        <h2>About me</h2>
+        <p class="lead">I am Latifat from Ikire. I love beautiful things, and I started this shop to help women find aesthetic products they can trust, delivered with a smile.</p>
+      </div>
+    </section>
+
+    <section class="goal">
+      <div class="section-inner">
+        <h2>My goal</h2>
+        <strong>$20,000</strong>
+        <p>in sales over the next 12 months, one happy customer at a time.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-inner">
+        <h2>Order or ask a question</h2>
+        <p class="lead">Send me a message and I will reply as soon as I can.</p>
+        <div class="contact-buttons">
+          <a class="btn dark" href="mailto:your-email@example.com">Email me</a>
+          <a class="btn whatsapp" href="https://wa.me/2348131027617">Chat on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Omotoso Latifat Motunrayo. Ikire.
+  </footer>
+
+</body>
+</html>
